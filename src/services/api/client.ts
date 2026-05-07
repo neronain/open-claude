@@ -310,6 +310,7 @@ export async function getAnthropicClient({
       reasoningEffort: shimReasoningEffort,
     }) as unknown as Anthropic
   }
+
   if (isEnvTruthy(process.env.CLAUDE_CODE_USE_BEDROCK)) {
     const { AnthropicBedrock } = await import('@anthropic-ai/bedrock-sdk')
     // Use region override for small fast model if specified
